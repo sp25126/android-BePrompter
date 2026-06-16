@@ -1,0 +1,10 @@
+Analyzing be_prompter_community...                              
+
+   info - An uninitialized field should have an explicit type annotation - lib\firebase_options.dart:4:14 - prefer_typing_uninitialized_variables
+   info - Missing type annotation - lib\firebase_options.dart:4:14 - strict_top_level_inference
+warning - Unused import: 'package:flutter_dotenv/flutter_dotenv.dart' - lib\main.dart:3:8 - unused_import
+   info - The type name 'Scaffold_With_BottomNav' isn't an UpperCamelCase identifier - lib\src\core\router\router.dart:55:7 - camel_case_types
+  error - The argument type 'CardTheme' can't be assigned to the parameter type 'CardThemeData?'.  - lib\src\shared\theme\app_theme.dart:34:16 - argument_type_not_assignable
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\src\shared\theme\app_theme.dart:38:46 - deprecated_member_use
+
+6 issues found. (ran in 3.9s)

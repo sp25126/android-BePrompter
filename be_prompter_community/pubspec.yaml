@@ -1,0 +1,56 @@
+name: be_prompter_community
+description: A new Flutter project.
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.1.0 <4.0.0'
+  flutter: ">=3.13.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: any
+  google_fonts: any
+  flutter_riverpod: any
+  riverpod_annotation: any
+  hooks_riverpod: any
+  flutter_hooks: any
+  go_router: any
+  cached_network_image: any
+  flutter_svg: any
+  gap: any
+  shimmer: any
+  timeago: any
+  uuid: any
+  image_picker: any
+  dio: any
+  flutter_dotenv: any
+  freezed_annotation: any
+  json_annotation: any
+  shared_preferences: any
+  share_plus: any
+  path_provider: any
+  hive: any
+  hive_flutter: any
+  crypto: any
+  video_player: any
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: any
+  build_runner: any
+  riverpod_generator: any
+  freezed: any
+  json_serializable: any
+  hive_generator: any
+
+flutter:
+  uses-material-design: true
+  assets:
+    - .env
+    - assets/images/
+    - assets/Bepro.jpg
+    - assets/videos/robot.prompt.mp4

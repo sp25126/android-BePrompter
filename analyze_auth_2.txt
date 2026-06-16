@@ -1,0 +1,11 @@
+Analyzing be_prompter_community...                              
+
+  error - Undefined class 'RouterRef' - lib\src\core\router\router.dart:19:17 - undefined_class
+  error - Undefined class 'AuthRepositoryRef' - lib\src\features\auth\data\auth_providers.dart:10:31 - undefined_class
+  error - Undefined class 'AuthStateChangesRef' - lib\src\features\auth\data\auth_providers.dart:15:32 - undefined_class
+  error - Undefined class 'AppUserRef' - lib\src\features\auth\data\auth_providers.dart:20:26 - undefined_class
+  error - The class 'GoogleSignIn' doesn't have an unnamed constructor - lib\src\features\auth\data\auth_repository.dart:28:30 - new_with_undefined_constructor_default
+  error - The method 'signIn' isn't defined for the type 'GoogleSignIn' - lib\src\features\auth\data\auth_repository.dart:28:45 - undefined_method
+  error - Missing concrete implementations of '_$AppUser.toJson', 'getter _$AppUser.bio', 'getter _$AppUser.createdAt', 'getter _$AppUser.displayName', and 7 more - lib\src\features\auth\domain\app_user.dart:7:7 - non_abstract_class_inherits_abstract_member
+
+7 issues found. (ran in 2.5s)
